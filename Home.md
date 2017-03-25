@@ -1,1 +1,1 @@
-Welcome to the HermitCraft wiki!
+Willkommen!
