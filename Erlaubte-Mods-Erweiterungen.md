@@ -1,6 +1,6 @@
 Optifine [Download](http://optifine.net/downloadx?f=OptiFine_1.11.2_HD_U_B7.jar&x=f2e278054b3f0f87383786d682124081)
 
-Texturepacks, **DÜRFEN KEINEN VORTEIL BRINGEN (z.B. X-Ray)** [Faithfull Download](https://mods.curse.com/texture-packs/minecraft/236821-faithful-vanilla/2369820) [Sphax Download](http://bdcraft.net/download/?z=PureBDcraft%20%2064x%20MC111)
+Texturepacks, **DÜRFEN KEINEN VORTEIL BRINGEN** [Faithfull Download](https://mods.curse.com/texture-packs/minecraft/236821-faithful-vanilla/2369820) ; [Sphax Download](http://bdcraft.net/download/?z=PureBDcraft%20%2064x%20MC111)
 
 JourneyMap [Download](https://mods.curse.com/mc-mods/minecraft/journeymap-32274/2383115)
 
